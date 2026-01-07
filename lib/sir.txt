@@ -1,0 +1,34 @@
+at PHASE_CLIENT_APPLY_ANIMATION
+D/InputConnectionAdaptor( 8754): The input method toggled cursor monitoring on
+I/flutter ( 8754): CLICKED ON SIGNED IN BUTTON
+I/flutter ( 8754): Sending data:
+I/flutter ( 8754): name: sir
+I/flutter ( 8754): email: sir@gmail.com
+I/flutter ( 8754): password: 98765432
+I/flutter ( 8754): confirm_password: 98765432
+I/flutter ( 8754): term_condition: Yes
+I/flutter ( 8754): fcm_token: fcm_token
+I/flutter ( 8754): device_id: device_id
+I/flutter ( 8754): device_type: android
+I/flutter ( 8754): === FORM FIELDS BEING SENT ===
+I/flutter ( 8754): name: sir (String)
+I/flutter ( 8754): email: sir@gmail.com (String)
+I/flutter ( 8754): password: 98765432 (String)
+I/flutter ( 8754): confirm_password: 98765432 (String)
+I/flutter ( 8754): term_condition: Yes (String)
+I/flutter ( 8754): fcm_token: fcm_token (String)
+I/flutter ( 8754): device_id: device_id (String)
+I/flutter ( 8754): device_type: android (String)
+I/flutter ( 8754): === END FORM FIELDS ===
+I/flutter ( 8754): PRINT OUTPUT: API RESPONSE Response Status: 200 
+I/flutter ( 8754):
+I/flutter ( 8754): PRINT OUTPUT: API RESPONSE Response Data: {status: true, message: Register Successfully!}
+I/flutter ( 8754): term_condition: Yes (String)
+I/flutter ( 8754): fcm_token: fcm_token (String)
+I/flutter ( 8754): device_id: device_id (String)
+I/flutter ( 8754): device_type: android (String)
+I/flutter ( 8754): === END FORM FIELDS ===
+I/flutter ( 8754): PRINT OUTPUT: API RESPONSE Response Status: 200
+I/flutter ( 8754):
+I/flutter ( 8754): PRINT OUTPUT: API RESPONSE Response Data: {status: true, message: Register Successfully!}
+I/flutter ( 8754):

@@ -1,0 +1,30 @@
+I/ImeTracker( 8527): com.example.cloudwapp_login_registration:f3ada65: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+D/InsetsController( 8527): show(ime(), fromIme=false)
+I/ImeTracker( 8527): com.example.cloudwapp_login_registration:f3ada65: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InputConnectionAdaptor( 8527): The input method toggled cursor monitoring on
+I/flutter ( 8527): CLICKED ON SIGNED IN BUTTON
+I/flutter ( 8527): Sending data:
+I/flutter ( 8527): name: Aniket
+I/flutter ( 8527): email: rathore@gmail.com
+I/flutter ( 8527): password: 98765432
+I/flutter ( 8527): confirm_password: 98765432
+I/flutter ( 8527): term_condition: Yes
+I/flutter ( 8527): fcm_token: fcm_token
+I/flutter ( 8527): device_id: device_id
+I/flutter ( 8527): device_type: android
+I/flutter ( 8527): === FORM FIELDS BEING SENT ===
+I/flutter ( 8527): name: Aniket (String)
+I/flutter ( 8527): email: rathore@gmail.com (String)
+I/flutter ( 8527): password: 98765432 (String)
+I/flutter ( 8527): confirm_password: 98765432 (String)
+I/flutter ( 8527): term_condition: Yes (String)
+I/flutter ( 8527): fcm_token: fcm_token (String)
+I/flutter ( 8527): device_id: device_id (String)
+I/flutter ( 8527): device_type: android (String)
+I/flutter ( 8527): === END FORM FIELDS ===
+I/flutter ( 8527): PRINT OUTPUT: API RESPONSE Response Status: 200 
+I/flutter ( 8527):
+I/flutter ( 8527): PRINT OUTPUT: API RESPONSE Response Data: {status: true, message: Register Successfully!}
+I/flutter ( 8527):
+
+Application finished.
